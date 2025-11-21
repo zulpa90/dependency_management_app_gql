@@ -1,5 +1,4 @@
 import { IResolvers } from '@graphql-tools/utils';
-import { peopleDataSource } from '../../data/peopledata';
 import { Db, ObjectId } from 'mongodb';
 import jwt from 'jsonwebtoken'
 // import bcryptjs from 'bcryptjs';
@@ -57,7 +56,6 @@ const userResolver: IResolvers = {
                     { _id: new ObjectId(args._id) },
                     { $set: args.user }
                 );
-
                 return "User updated successfully";
             } catch (error) {
                 console.log(error);
@@ -73,8 +71,5 @@ const userResolver: IResolvers = {
         }
     }
 }
-
-
-
 
 export default userResolver;

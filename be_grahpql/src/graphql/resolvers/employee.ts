@@ -1,5 +1,4 @@
 import { IResolvers } from '@graphql-tools/utils';
-import { peopleDataSource } from '../../data/peopledata';
 import { Db, ObjectId } from 'mongodb';
 
 const employeeResolver: IResolvers = {
@@ -37,7 +36,6 @@ const employeeResolver: IResolvers = {
                     { _id: new ObjectId(args._id) },
                     { $set: args.employee }
                 );
-
                 return "Employee updated successfully";
             } catch (error) {
                 console.log(error);

@@ -1,5 +1,4 @@
 import { IResolvers } from '@graphql-tools/utils';
-import { peopleDataSource } from '../../data/peopledata';
 import { Db, ObjectId } from 'mongodb';
 
 const skillResolver: IResolvers = {
